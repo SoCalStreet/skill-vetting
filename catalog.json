@@ -1,0 +1,158 @@
+{
+  "version": "1.0",
+  "last_updated": "2026-06-19",
+  "marketplaces": [
+    {
+      "name": "SkillsLLM",
+      "url": "https://skillsllm.com/",
+      "scale": "3100+",
+      "notes": "Security-vetted, searchable by category. 10 categories. Best for browsing."
+    },
+    {
+      "name": "mcpservers.org Agent Skills",
+      "url": "https://mcpservers.org/agent-skills",
+      "scale": "1900+",
+      "notes": "Organized by author. Official skills from Microsoft (669), GitHub (376), Anthropic (353), Vercel (312), OpenAI (211)."
+    },
+    {
+      "name": "VoltAgent awesome-agent-skills",
+      "url": "https://github.com/VoltAgent/awesome-agent-skills",
+      "scale": "1400+",
+      "notes": "Hand-picked, not AI-slop. Official team skills from Anthropic, Google, Microsoft, NVIDIA, OpenAI, Figma, Sentry, Cloudflare, etc."
+    },
+    {
+      "name": "awesome-skills.com",
+      "url": "https://awesome-skills.com/",
+      "scale": "750+",
+      "notes": "Cybersecurity focused. MITRE ATT&CK mapped. Includes Python forensics scripts."
+    },
+    {
+      "name": "alirezarezvani/claude-skills",
+      "url": "https://github.com/alirezarezvani/claude-skills",
+      "scale": "Large",
+      "notes": "Community library, multi-agent (Claude Code, Codex, Gemini CLI, Cursor, +9 more)."
+    }
+  ],
+  "skills": [
+    {
+      "name": "frontend-design",
+      "source": "github.com/anthropics/skill-frontend-design",
+      "marketplace": "VoltAgent",
+      "category": "creative",
+      "description": "Generates distinctive, production-grade frontend interfaces. Avoids generic AI aesthetics.",
+      "scan_score": null,
+      "scan_severity": null,
+      "vetted": false,
+      "installed": false,
+      "notes": "Official Anthropic skill. Good complement to our creative/design skills."
+    },
+    {
+      "name": "defuddle",
+      "source": "github.com/kepano/defuddle",
+      "marketplace": "mcpservers.org",
+      "category": "research",
+      "description": "Extracts clean markdown from web pages, removing clutter/navigation to save tokens.",
+      "scan_score": null,
+      "scan_severity": null,
+      "vetted": false,
+      "installed": false,
+      "notes": "Token-efficient alternative to web_extract. Could replace heavier scraping."
+    },
+    {
+      "name": "caveman-compress",
+      "source": "github.com/JuliusBrussee/caveman",
+      "marketplace": "SkillsLLM",
+      "category": "productivity",
+      "description": "Compresses natural language memory files into caveman format to save input tokens. Preserves technical substance.",
+      "scan_score": null,
+      "scan_severity": null,
+      "vetted": false,
+      "installed": false,
+      "notes": "65% token reduction. Interesting for cost-conscious workflows."
+    },
+    {
+      "name": "claude-mem",
+      "source": "github.com/thedotmack/claude-mem",
+      "marketplace": "SkillsLLM",
+      "category": "productivity",
+      "description": "Persistent context across sessions for every agent. Captures, compresses with AI, re-injects relevant context.",
+      "scan_score": null,
+      "scan_severity": null,
+      "vetted": false,
+      "installed": false,
+      "notes": "Multi-agent: Claude Code, Codex, Gemini, Hermes, Copilot. 83k stars."
+    },
+    {
+      "name": "ui-ux-pro-max",
+      "source": "github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "marketplace": "SkillsLLM",
+      "category": "creative",
+      "description": "AI skill providing design intelligence for professional UI/UX across multiple platforms.",
+      "scan_score": null,
+      "scan_severity": null,
+      "vetted": false,
+      "installed": false,
+      "notes": "93k stars. Could complement popular-web-designs skill."
+    },
+    {
+      "name": "skillhub",
+      "source": "github.com/iflytek/skillhub",
+      "marketplace": "SkillsLLM",
+      "category": "devops",
+      "description": "Self-hosted, open-source agent skill registry for enterprises. Publish & version skill packages. RBAC + audit logs.",
+      "scan_score": null,
+      "scan_severity": null,
+      "vetted": false,
+      "installed": false,
+      "notes": "Could be useful for managing our growing skill library."
+    },
+    {
+      "name": "firecrawl-skills",
+      "source": "github.com/mendableai/firecrawl-skills",
+      "marketplace": "VoltAgent",
+      "category": "research",
+      "description": "Official Firecrawl skills: build integration, browser interaction, scraping, and search.",
+      "scan_score": null,
+      "scan_severity": null,
+      "vetted": false,
+      "installed": false,
+      "notes": "We already use Firecrawl via Nous subscription. Could optimize our scraping."
+    },
+    {
+      "name": "browser-act",
+      "source": "github.com/browser-act/browser-act",
+      "marketplace": "mcpservers.org",
+      "category": "productivity",
+      "description": "Browser automation CLI with stealth and captcha solving. Stealth + Real Chrome modes.",
+      "scan_score": null,
+      "scan_severity": null,
+      "vetted": false,
+      "installed": false,
+      "notes": "Anti-bot walls. Could help with Akamai-blocked IR sites in earnings-collector."
+    },
+    {
+      "name": "n8n",
+      "source": "github.com/n8n-io/n8n",
+      "marketplace": "SkillsLLM",
+      "category": "productivity",
+      "description": "Fair-code workflow automation with native AI. Visual building + custom code. 400+ integrations.",
+      "scan_score": null,
+      "scan_severity": null,
+      "vetted": false,
+      "installed": false,
+      "notes": "193k stars. Could replace some cron-based workflows with visual pipelines."
+    },
+    {
+      "name": "skill-optimizer",
+      "source": "github.com/hqhq1025/skill-optimizer",
+      "marketplace": "VoltAgent",
+      "category": "software-development",
+      "description": "Diagnose and optimize Agent Skills (SKILL.md) with real session data and research-backed static analysis.",
+      "scan_score": null,
+      "scan_severity": null,
+      "vetted": false,
+      "installed": false,
+      "notes": "Could help optimize our existing skills for better agent performance."
+    }
+  ]
+}
